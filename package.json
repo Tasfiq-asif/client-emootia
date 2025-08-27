@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "docker:build": "docker build -t headhill-client .",
+    "docker:run": "docker run -p 3000:3000 headhill-client"
   },
   "dependencies": {
     "react": "19.1.0",
